@@ -1,2 +1,2 @@
 # python-beginner-games
-A simple game designed for playing rock, paper, scissors.
+Simple games designed to play for fun. (with computer systems)
